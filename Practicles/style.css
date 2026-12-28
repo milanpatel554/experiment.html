@@ -1,0 +1,54 @@
+ body {
+    background-color: #d9f0ed;
+    font-family: Arial;
+}
+
+.form-box {
+    width: 350px;
+    margin: 30px auto;
+    padding: 25px;
+    background-color: #eafaf7;
+    border: 2px solid white;
+}
+
+h2 {
+    text-align: center;
+    color: #536b82;
+}
+
+label {
+    display: block;
+    margin-top: 18px;
+    margin-bottom: 8px;
+    color: #52616d;
+}
+
+input[type="text"],
+input[type="email"],
+input[type="password"],
+select {
+    width: 95%;
+    padding: 10px;
+    border: 1px solid lightgray;
+}
+
+.gender {
+    margin-top: 8px;
+}
+
+.gender input {
+    margin-left: 5px;
+}
+
+.terms {
+    margin-top: 22px;
+}
+
+button {
+    width: 100%;
+    padding: 12px;
+    margin-top: 20px;
+    color: white;
+    background-color: #a99bc4;
+    border: none;
+}
